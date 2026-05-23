@@ -1,0 +1,805 @@
+* {
+	margin: 0%;
+	padding: 0%;
+	box-sizing: border-box;
+}
+html,
+body {
+	height: 100%;
+	width: 100%;
+	/* background-color: red; */
+	overflow-x: hidden;
+}
+.main {
+	height: 100vh;
+	width: 100%;
+	background-image: url(https://sokocentre.com/wp-content/webpc-passthru.php?src=https://sokocentre.com/wp-content/uploads/2021/05/1_dkjx4R6lMvQgYBpBQeMjgw.jpeg&nocache=1);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	position: relative;
+}
+.main:hover {
+	background-image: url(https://d12aarmt01l54a.cloudfront.net/cms/images/Media-20200810222601/808-440.png);
+	background-position: top;
+	background-size: cover;
+	background-repeat: no-repeat;
+	transition: all;
+	transition: 5s;
+}
+.nav {
+	height: 10vh;
+	width: 100%;
+	background-color: rgba(65, 165, 65, 0.477);
+	backdrop-filter: blur(4px);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.navleft {
+	height: 15vh;
+	width: 30%;
+	/* background-color: rgb(147, 6, 6); */
+}
+.navright {
+	height: 15vh;
+	width: 70%;
+	/* background-color: rgba(216, 216, 21, 0.843); */
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+.navleft > img {
+	width: 15%;
+	margin-left: 30px;
+	margin-top: 17px;
+}
+.navright > h3 {
+	cursor: pointer;
+	font-family: sans-serif;
+	font-size: 20px;
+	font-weight: 700;
+	color: white;
+	position: relative;
+}
+.navright > h3::after {
+	content: '';
+	position: absolute;
+	left: 0;
+	bottom: -5px;
+	height: 3px;
+	width: 0%;
+	background-color: black;
+	transition: all ease 0.3s;
+}
+.navright > h3:hover::after {
+	width: 100%;
+}
+.box {
+	height: 300px;
+	width: 500px;
+	background-color: rgb(173, 230, 207);
+	/* background-image: url(https://imgeng.jagran.com/images/2020/dec/farmers1609126174133.jpg); */
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	position: absolute;
+	left: 5%;
+	top: 85%;
+	/* padding-left: 40px; */
+	padding: 30px;
+	/* padding-right: 40px; */
+	border-radius: 3px;
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+}
+/* .box:hover {
+	background-image: url(https://imgeng.jagran.com/images/2020/dec/farmers1609126174133.jpg);
+	transition-delay: 7s;
+	transition-duration: 4s;
+	transition-property: font-size;
+	opacity: 0.5;
+} */
+.box > h1 {
+	/* position: absolute;
+	left: 27%;
+	top: 5%; */
+	color: #100f0fe2;
+	font-weight: 600;
+}
+.parag {
+	height: 30%;
+	width: 100%;
+	/* background-color: yellow; */
+	/* position: absolute; */
+	/* top: 50%; */
+	color: rgb(26, 26, 26);
+}
+.cont {
+	height: 100%;
+	width: 100%;
+	/* background-color: lightsalmon; */
+	position: relative;
+	top: 30%;
+}
+.navbar {
+	height: 65vh;
+	width: 100%;
+	/* background-color:lightslategray; */
+	position: absolute;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.left {
+	width: 29%;
+	height: 65vh;
+	/* background-color:rgb(21, 37, 182); */
+	background-image: url(https://us.123rf.com/450wm/altitudevisual/altitudevisual2304/altitudevisual230468750/203260909-gmo-crop-field-with-rows-of-vibrant-and-healthy-plants-created-with-generative-ai.jpg?ver=6);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.left:hover {
+	background-image: url(https://imgeng.jagran.com/images/2020/dec/FARMLSAWS1608107238336.jpg);
+	background-position: left;
+	background-size: cover;
+	background-repeat: no-repeat;
+	transition: all;
+	transition: 3s;
+}
+.right {
+	width: 29%;
+	height: 65vh;
+	/* background-color:rgb(221, 57, 183); */
+	background-image: url(https://cdn.zeebiz.com/sites/default/files/styles/zeebiz_850x478/public/2020/03/17/114263-farmers-reuters.jpg?itok=CbjMyKE5);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.right:hover {
+	background-image: url(https://as1.ftcdn.net/v2/jpg/04/54/03/36/1000_F_454033609_6amRLX2o9uApISggTvOsF6KVETfoZYyF.jpg);
+	background-size: cover;
+	background-position: left;
+	background-repeat: no-repeat;
+	transition: all;
+	transition: 3s;
+}
+
+.center {
+	width: 29%;
+	height: 65vh;
+	/* background-color:rgb(32, 228, 22); */
+	background-image: url(https://www.nationalgeographic.com/foodfeatures/feeding-9-billion/images/carousel3/images_1536/steinmetzb7_1536.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.center:hover {
+	background-image: url(https://www.indiafilings.com/learn/wp-content/uploads/2018/07/Small-Farmer-Certificate.jpg);
+	background-position: left;
+	background-size: cover;
+	background-repeat: no-repeat;
+	transition: all;
+	transition: 3s;
+}
+.left > button {
+	padding: 10px 70px;
+	background-color: yellow;
+	position: absolute;
+	top: 102%;
+	left: 7%;
+}
+
+.page2 {
+	height: 100vh;
+	width: 100%;
+	/* background-color:cyan; */
+	position: relative;
+	/* top: 25px; */
+	padding: 20px 0;
+}
+.heading {
+	height: 15%;
+	width: 100%;
+	/* background-color: red; */
+	position: absolute;
+	left: 35%;
+}
+.heading > p {
+	position: absolute;
+	left: -10px;
+}
+.heading > h1 {
+	font-size: 40px;
+	font-weight: 600;
+	font-family: sans-serif;
+}
+.card {
+	width: 100%;
+	height: 85%;
+	/* background-color:yellow; */
+	background-image: url(https://www.agrirs.co.uk/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeGxVRHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--4aa93033a122504c31953538a67894e0729451c5/iStock_1184246970.jpg);
+	background-position: top;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.card:hover {
+	background-image: url(https://as1.ftcdn.net/v2/jpg/06/29/57/28/1000_F_629572879_pqPRnShc6cvDZM5oGijY7nvYcElvdPiD.jpg);
+	transition: 3s;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+.formal {
+	height: 100%;
+	width: 100%;
+	/* background-color:rgba(255, 255, 0, 0.896); */
+}
+.bnav {
+	height: 15vh;
+	width: 100%;
+	background-color: rgb(175, 174, 174);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 21%;
+}
+.bnav > h4 {
+	font-size: 20px;
+	font-family: sans-serif;
+	font-weight: 600;
+}
+.top {
+	width: 100%;
+	height: 44%;
+	/* background-color: pink; */
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	cursor: pointer;
+}
+.top1 {
+	width: 33%;
+	height: 100%;
+	background-image: url(https://t4.ftcdn.net/jpg/01/77/01/51/240_F_177015196_OuWuqbollTdNinvSwtaJVQDATOo4TFRi.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	object-fit: cover;
+}
+.top1:hover {
+	border-radius: 50%;
+	transition: all ease 1s;
+}
+.top2 {
+	width: 33%;
+	height: 100%;
+	background-image: url(https://as2.ftcdn.net/v2/jpg/01/99/01/33/1000_F_199013359_gHiLZO47ON7DXgEaCM9iFbogano56OEd.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.top2:hover {
+	border-radius: 50%;
+	background-image: url(https://www.gardeningknowhow.com/wp-content/uploads/2021/03/apricot-harvest-on-a-sunny-day-400x300.jpg);
+	transition: 3s;
+}
+.top3 {
+	width: 33%;
+	height: 100%;
+	background-image: url(https://i.ytimg.com/vi/k7r_fsIPenw/hqdefault.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.top3:hover {
+	border-radius: 50%;
+	background-image: url(https://static.toiimg.com/thumb/87763252.cms?width=680&height=512&imgsize=42338);
+	transition: 3s;
+}
+.bottom {
+	width: 100%;
+	height: 7%;
+	/* background-color: rgb(119, 8, 26); */
+	display: flex;
+	justify-content: space-around;
+	/* align-items: center; */
+	line-height: 15px;
+}
+.btn1 {
+	width: 25%;
+	height: 100%;
+	/* background-color:rgb(39, 36, 164); */
+	display: flex;
+	background-color: lightblue;
+	/* color: white; */
+	justify-content: center;
+	margin-top: 10px;
+	align-items: center;
+}
+.btn1 > h4 {
+	font-size: 20px;
+}
+.btn1:hover {
+	background-color: lightgreen;
+	transition: 2s;
+}
+.btn2 {
+	width: 25%;
+	height: 100%;
+	background-color: lightblue;
+	display: flex;
+	justify-content: center;
+	margin-top: 10px;
+	align-items: center;
+}
+.btn2 > h4 {
+	font-size: 20px;
+}
+.btn2:hover {
+	background-color: lightgreen;
+	transition: 2s;
+}
+.btn3 {
+	width: 25%;
+	height: 100%;
+	background-color: lightblue;
+	display: flex;
+	justify-content: center;
+	margin-top: 10px;
+	align-items: center;
+}
+.btn3 > h4 {
+	font-size: 20px;
+}
+.btn3:hover {
+	background-color: lightgreen;
+	transition: 2s;
+}
+.footer {
+	height: 55%;
+	/* background-color: yellow; */
+	/* background-image: url(https://saiplatform.org/wp-content/uploads/2019/03/commit-04-img-02-1920x1029.jpg); */
+	background-color: rgb(46, 73, 55);
+	backdrop-filter: blur(3px);
+	width: 100%;
+	/* display: flex; */
+	justify-content: space-between;
+	align-items: center;
+	color: white;
+	font-family: gilroy;
+	text-align: center;
+	padding: 30px 100px;
+}
+/* .lfooter{ */
+/* width: 50%; */
+/* height: 100vh; */
+/* background-color:red; */
+
+/* .rfooter{ */
+/* width: 50%; */
+/* height: 100vh; */
+/* background-color:rgb(59, 215, 62); */
+
+.footer > h1 {
+	font-size: 45px;
+}
+.footer > p {
+	/* padding-left: 20%; */
+	font-size: 25px;
+}
+.social {
+	height: 20%;
+	background-color: transparent;
+	/* background-image: url(https://saiplatform.org/wp-content/uploads/2019/03/commit-04-img-02-1920x1029.jpg); */
+	width: 100%;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+.social > .ft1 {
+	/* margin-left: 5%; */
+	margin-bottom: 5%;
+	/* background-color: red; */
+}
+.social > .ft2 {
+	margin-bottom: 5%;
+	/* background-color: rgb(8, 82, 98); */
+}
+.social > .ft3 {
+	margin-bottom: 5%;
+	/* background-color: rgb(86, 74, 74); */
+}
+.ft1 > img {
+	width: 50px;
+	/* margin: 5%px; */
+}
+.ft2 > img {
+	width: 50px;
+	/* margin: 5%px; */
+}
+.ft3 > img {
+	width: 50px;
+	/* margin: 5%px; */
+}
+.top1:hover {
+	background-color: transparent;
+	transition: all 0.7s;
+}
+
+@media only screen and (max-width: 600px) {
+	.main {
+		width: 100vw;
+	}
+	.nav {
+		height: 10vh;
+		width: 100%;
+		background-color: rgba(65, 165, 65, 0.477);
+		backdrop-filter: blur(4px);
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+	.navleft {
+		height: 15vh;
+		width: 30%;
+		/* background-color: rgb(147, 6, 6); */
+	}
+	.navright {
+		height: 15vh;
+		width: 70%;
+		/* background-color: rgba(216, 216, 21, 0.843); */
+		display: flex;
+		justify-content: space-around;
+		align-items: center;
+	}
+	.navleft > img {
+		width: 15%;
+		margin-left: 30px;
+		margin-top: 17px;
+	}
+	.navright > h3 {
+		cursor: pointer;
+		font-family: sans-serif;
+		font-size: 15px;
+		font-weight: 700;
+		color: white;
+		position: relative;
+	}
+	.navright > h3::after {
+		content: '';
+		position: absolute;
+		left: 0;
+		bottom: -5px;
+		height: 3px;
+		width: 0%;
+		background-color: black;
+		transition: all ease 0.3s;
+	}
+	.navright > h3:hover::after {
+		width: 100%;
+	}
+	.box {
+		height: 300px;
+		width: 90%;
+		background-color: rgb(173, 230, 207);
+		/* background-image: url(https://imgeng.jagran.com/images/2020/dec/farmers1609126174133.jpg); */
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		position: absolute;
+		left: 5%;
+		top: 60%;
+		padding: 15px;
+	}
+	.cont {
+		height: 100%;
+		width: 100%;
+		/* background-color: lightsalmon; */
+		position: relative;
+		top: 10%;
+	}
+	.navbar {
+		height: fit-content;
+		width: 100%;
+		/* background-color:lightslategray; */
+		position: absolute;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		align-items: center;
+        gap: 20px;
+	}
+	.left {
+		width: 80%;
+		height: 25vh;
+		/* background-color:rgb(21, 37, 182); */
+		background-image: url(https://us.123rf.com/450wm/altitudevisual/altitudevisual2304/altitudevisual230468750/203260909-gmo-crop-field-with-rows-of-vibrant-and-healthy-plants-created-with-generative-ai.jpg?ver=6);
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	.left:hover {
+		background-image: url(https://imgeng.jagran.com/images/2020/dec/FARMLSAWS1608107238336.jpg);
+		background-position: left;
+		background-size: cover;
+		background-repeat: no-repeat;
+		transition: all;
+		transition: 3s;
+	}
+	.right {
+		width: 80%;
+		height: 25vh;
+		/* background-color:rgb(221, 57, 183); */
+		background-image: url(https://cdn.zeebiz.com/sites/default/files/styles/zeebiz_850x478/public/2020/03/17/114263-farmers-reuters.jpg?itok=CbjMyKE5);
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	.right:hover {
+		background-image: url(https://as1.ftcdn.net/v2/jpg/04/54/03/36/1000_F_454033609_6amRLX2o9uApISggTvOsF6KVETfoZYyF.jpg);
+		background-size: cover;
+		background-position: left;
+		background-repeat: no-repeat;
+		transition: all;
+		transition: 3s;
+	}
+
+	.center {
+		width: 80%;
+		height: 25vh;
+		/* background-color:rgb(32, 228, 22); */
+		background-image: url(https://www.nationalgeographic.com/foodfeatures/feeding-9-billion/images/carousel3/images_1536/steinmetzb7_1536.jpg);
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	.center:hover {
+		background-image: url(https://www.indiafilings.com/learn/wp-content/uploads/2018/07/Small-Farmer-Certificate.jpg);
+		background-position: left;
+		background-size: cover;
+		background-repeat: no-repeat;
+		transition: all;
+		transition: 3s;
+	}
+    
+.page2 {
+	height: 100vh;
+	width: 100vw;
+	/* background-color:cyan; */
+	position: relative;
+	/* top: 25px; */
+	padding: 20px 0;
+}
+.heading {
+	height: 15%;
+	width: 100%;
+	/* background-color: red; */
+	position: absolute;
+    left: 0;
+    transform: translate(0% , 0%);
+}
+.heading > p {
+	position: absolute;
+	left: -10px;
+}
+.heading > h1 {
+	font-size: 20px;
+	font-weight: 600;
+	font-family: sans-serif;
+}
+.card {
+	width: 100%;
+	height: 85%;
+	/* background-color:yellow; */
+	background-image: url(https://www.agrirs.co.uk/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeGxVRHc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--4aa93033a122504c31953538a67894e0729451c5/iStock_1184246970.jpg);
+	background-position: top;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.card:hover {
+	background-image: url(https://as1.ftcdn.net/v2/jpg/06/29/57/28/1000_F_629572879_pqPRnShc6cvDZM5oGijY7nvYcElvdPiD.jpg);
+	transition: 3s;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+.formal {
+	height: 100%;
+	width: 100%;
+	/* background-color:rgba(255, 255, 0, 0.896); */
+}
+.bnav {
+	height: 15vh;
+	width: 100%;
+	background-color: rgb(175, 174, 174);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 21%;
+}
+.bnav > h4 {
+	font-size: 20px;
+	font-family: sans-serif;
+	font-weight: 600;
+}
+.top {
+	width: 100%;
+	height: 44%;
+	/* background-color: pink; */
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	cursor: pointer;
+}
+.top1 {
+	width: 33%;
+	height: 100%;
+	background-image: url(https://t4.ftcdn.net/jpg/01/77/01/51/240_F_177015196_OuWuqbollTdNinvSwtaJVQDATOo4TFRi.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	object-fit: cover;
+}
+.top1:hover {
+	border-radius: 50%;
+	transition: all ease 1s;
+}
+.top2 {
+	width: 33%;
+	height: 100%;
+	background-image: url(https://as2.ftcdn.net/v2/jpg/01/99/01/33/1000_F_199013359_gHiLZO47ON7DXgEaCM9iFbogano56OEd.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.top2:hover {
+	border-radius: 50%;
+	background-image: url(https://www.gardeningknowhow.com/wp-content/uploads/2021/03/apricot-harvest-on-a-sunny-day-400x300.jpg);
+	transition: 3s;
+}
+.top3 {
+	width: 33%;
+	height: 100%;
+	background-image: url(https://i.ytimg.com/vi/k7r_fsIPenw/hqdefault.jpg);
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.top3:hover {
+	border-radius: 50%;
+	background-image: url(https://static.toiimg.com/thumb/87763252.cms?width=680&height=512&imgsize=42338);
+	transition: 3s;
+}
+.bottom {
+	width: 100%;
+	height: 7%;
+	/* background-color: rgb(119, 8, 26); */
+	display: flex;
+	justify-content: space-around;
+	/* align-items: center; */
+	line-height: 15px;
+}
+.btn1 {
+	width: 25%;
+	height: 100%;
+	/* background-color:rgb(39, 36, 164); */
+	display: flex;
+	background-color: lightblue;
+	/* color: white; */
+	justify-content: center;
+	margin-top: 10px;
+	align-items: center;
+}
+.btn1 > h4 {
+	font-size: 20px;
+}
+.btn1:hover {
+	background-color: lightgreen;
+	transition: 2s;
+}
+.btn2 {
+	width: 25%;
+	height: 100%;
+	background-color: lightblue;
+	display: flex;
+	justify-content: center;
+	margin-top: 10px;
+	align-items: center;
+}
+.btn2 > h4 {
+	font-size: 20px;
+}
+.btn2:hover {
+	background-color: lightgreen;
+	transition: 2s;
+}
+.btn3 {
+	width: 25%;
+	height: 100%;
+	background-color: lightblue;
+	display: flex;
+	justify-content: center;
+	margin-top: 10px;
+	align-items: center;
+}
+.btn3 > h4 {
+	font-size: 20px;
+}
+.btn3:hover {
+	background-color: lightgreen;
+	transition: 2s;
+}
+.footer {
+	height: 55%;
+	/* background-color: yellow; */
+	/* background-image: url(https://saiplatform.org/wp-content/uploads/2019/03/commit-04-img-02-1920x1029.jpg); */
+	background-color: rgb(46, 73, 55);
+	backdrop-filter: blur(3px);
+	width: 100%;
+	/* display: flex; */
+	justify-content: space-between;
+	align-items: center;
+	color: white;
+	font-family: gilroy;
+	text-align: center;
+	padding: 30px 100px;
+}
+/* .lfooter{ */
+/* width: 50%; */
+/* height: 100vh; */
+/* background-color:red; */
+
+/* .rfooter{ */
+/* width: 50%; */
+/* height: 100vh; */
+/* background-color:rgb(59, 215, 62); */
+
+.footer > h1 {
+	font-size: 45px;
+}
+.footer > p {
+	/* padding-left: 20%; */
+	font-size: 25px;
+}
+.social {
+	height: 20%;
+	background-color: transparent;
+	/* background-image: url(https://saiplatform.org/wp-content/uploads/2019/03/commit-04-img-02-1920x1029.jpg); */
+	width: 100%;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+.social > .ft1 {
+	/* margin-left: 5%; */
+	margin-bottom: 5%;
+	/* background-color: red; */
+}
+.social > .ft2 {
+	margin-bottom: 5%;
+	/* background-color: rgb(8, 82, 98); */
+}
+.social > .ft3 {
+	margin-bottom: 5%;
+	/* background-color: rgb(86, 74, 74); */
+}
+.ft1 > img {
+	width: 50px;
+	/* margin: 5%px; */
+}
+.ft2 > img {
+	width: 50px;
+	/* margin: 5%px; */
+}
+.ft3 > img {
+	width: 50px;
+	/* margin: 5%px; */
+}
+.top1:hover {
+	background-color: transparent;
+	transition: all 0.7s;
+}
+}

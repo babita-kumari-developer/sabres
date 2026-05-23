@@ -1,0 +1,268 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    /* background-color: black; */
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    /* background-color:cyan; */
+}
+.page1{
+height: 100vh;
+width: 100%;
+background-image: url(https://media.nfuonline.com/Uploaded_Files/_media/280/cdb430c9-ae80-4126-ae7d-4b031114c771_800.jpg?ratio=1.875&width=800&scale=1);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+.page1:hover{
+    background-image: url(https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/201803/turmeric_122217103038_032718115322.jpg);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    transition: ease all 2s;
+}
+.nav{
+    width: 100%;
+    height: 15vh;
+    background-color: rgb(240, 240, 149);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navleft{
+    height: 100%;
+    width: 25%;
+    /* background-color:red; */
+    display: flex;
+    /* justify-content: center; */
+    padding-left: 30px;
+    align-items: center;
+}
+.navleft>img{
+    width: 120px;
+    height:90px;
+}
+.navright{
+    height: 100%;
+    width: 75%;
+    /* background-color:yellow; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.cont{
+    height: 20vh;
+    width: 50vw;
+    /* background-color: gray; */
+    position: absolute;
+    margin-left:29%;
+    margin-top: 10%;
+    /* color: rgb(168, 5, 5); */
+    /* color: black; */
+    /* font-size: 20px; */
+    /* font-family: sans-serif; */
+    /* font-weight: 700; */
+}
+.cont>h1{
+    font-family: sans-serif;
+    margin-left:20%;
+    margin-top:10%;
+    color: rgb(104, 16, 16);   
+}
+.cont>p{
+    margin:30%;
+    margin-top:1%;
+    color: rgb(123, 20, 20);
+}
+.cont>button{
+    margin-left: 25%;
+    margin-bottom:55%;
+}
+.page2{
+    width: 100%;
+    height:100%;
+    /* background-color:rgb(206, 43, 71); */
+}
+.top h2{
+    width: 100%;
+    height: 15vh;
+    /* background-color:yellow; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    font-family: sans-serif;
+    word-spacing: 11px;
+    letter-spacing: 1px;
+}
+.cent{
+    width: 100%;
+    height: 65vh;
+    /* background-color:red; */
+    display: flex;
+    justify-content: space-evenly;
+}
+.lcent{
+    width: 31%;
+    height: 100% ;
+    background-image: url(https://5.imimg.com/data5/SELLER/Default/2023/1/RY/NR/AW/182316840/eicher-380-2wd-prima-g3-tractor-500x500.jpg);
+    background-position:center;
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+.lcent:hover{
+    background-image: url(https://www.gardeningknowhow.com/wp-content/uploads/2021/03/apricot-harvest-on-a-sunny-day-400x300.jpg);
+    transition: ease all 2s;
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    border-radius: 45px;
+}
+.mcent{
+    width: 31%;
+    height: 100% ;
+    /* background-color:rgb(5, 130, 107); */
+    background-image: url(https://dehaat-kheti-prod.s3.amazonaws.com/django-summernote/2023-08-04/76dfb9e4-7f7b-4a8e-ab2a-cfee9c892993.jpg);
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    border-radius: 45px;
+}
+.mcent:hover{
+    background-image: url(https://as1.ftcdn.net/v2/jpg/06/29/57/28/1000_F_629572879_pqPRnShc6cvDZM5oGijY7nvYcElvdPiD.jpg);
+    transition: ease all 2s;
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+.rcent{
+    width: 31%;
+    height: 100% ;
+    /* background-color:rgb(43, 202, 43); */
+    background-image: url(https://feeds.abplive.com/onecms/images/uploaded-images/2022/07/22/b80311927e747cf8f86ec12702bfffdc1658493881_original.jpg);
+    transition: ease all 2s;
+    background-position:bottom;
+    background-size:cover;
+    background-repeat: no-repeat;
+    border-radius: 45px;
+}
+.rcent:hover{
+    background-image: url(https://static.toiimg.com/thumb/87763252.cms?width=680&height=512&imgsize=42338);
+    background-position:bottom;
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+.bottom{
+    width: 100%;
+    height: 35%;
+    /* background-color:rgb(16, 181, 175); */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.lbottom{
+    width: 33%;
+    height: 100%;
+    /* background-color: tomato; */
+}
+.lbottom>p{
+    font-size:20px;
+}
+.mbottom{
+    width: 34%;
+    height: 100%;
+    /* background-color: rgb(55, 10, 41); */
+}
+.mbottom>p{
+    font-size:20px;
+}
+.rbottom{
+    width: 33%;
+    height: 100%;
+    /* background-color: rgb(7, 28, 68); */
+}
+.rbottom>p{
+    font-size:20px;
+}
+.btn1{
+    height:25%;
+    width: 50%;
+    margin-left:100px;
+    margin-top: 4%;
+    background-color: rgb(87, 87, 85);
+    border-radius: 10px;
+    color: white;
+    
+}
+.btn1:hover{
+background-color:green;
+}
+.btn2{
+    height:25%;
+    width: 50%;
+    margin-left:100px;
+    margin-top:1%;
+    /* background-color: rgb(111, 111, 13); */
+    background-color: rgb(87, 87, 85);
+    border-radius: 10px;
+    color: white;
+}
+.btn2:hover{
+    background-color:green;
+    }
+.btn3{
+    height:25%;
+    width: 50%;
+    margin-left:100px;
+    margin-top:1%;
+    /* background-color: rgb(16, 104, 164); */
+    background-color: rgb(87, 87, 85);
+    border-radius: 10px;
+    color: white;
+}
+.btn3:hover{
+    background-color:green;
+    transition: ease all 0.5s;
+    }
+.btn1>h3{
+padding: 15px 55px;
+}
+.btn2>h3{
+ padding: 15px 55px;
+    }
+.btn3>h3{
+padding: 15px 55px;
+  }
+  .footer{
+    height:30px;
+    width: 40px;
+    background-color:red;
+    margin-top:7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .footer>.im1{
+    height:100%;
+    width: 100%;
+    background-color:yellow;
+    background-image: url(insta.png);
+}
+  .footer>.im2{
+    height: 100%;
+    width: 7%;
+    background-color:rgb(47, 226, 56);
+  }  
+  .footer>.im3{
+    height: 100%;
+    width: 7%;
+    background-color:rgb(48, 56, 196);
+  }                            
